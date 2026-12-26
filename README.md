@@ -58,3 +58,17 @@ The rules pages that come with the module, in `packs/_source/rules` and in the c
 The robot is "[360 Sphere Robot](https://sketchfab.com/3d-models/360-sphere-robot-a0bd28b7133648848427a5c27975611b)" by mikeramos, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified. Every asset is listed in [docs/ASSETS.md](docs/ASSETS.md).
 
 Paizo Inc. does not publish, endorse or sponsor this module. Starfinder and the other trademarks owned by Paizo are property of Paizo Inc.
+
+## 🧰 My Starfinder 2e Modules
+
+| Module | Description |
+| :--- | :--- |
+| 🧑‍🚀 [**Character Builder**](https://github.com/brunocalado/sf2e-builder) | Creates a character in one window, from ancestry to equipment, and plans levels 2 to 20. |
+| ⚔️ [**Combater**](https://github.com/brunocalado/sf2e-combater) | Counts actions and reactions, suggests full turns, and records what the party knows about each enemy. |
+| ☢️ [**Hazarder**](https://github.com/brunocalado/sf2e-hazarder) | Runs hazards: their turns, their actions, and the checks that disable them. |
+| 📜 [**Quick Rules**](https://github.com/brunocalado/sf2e-quickrules) | One search for every rule, condition, action, trait, spell and item. |
+| 🚀 [**Starship Battle**](https://github.com/brunocalado/sf2e-sbattle) | Tactical starship combat, with the crew at their stations and a sensor map. |
+| 🛒 [**Store**](https://github.com/brunocalado/sf2e-store) | A shop window where players search, buy and sell the official equipment. |
+| 🐾 [**Summons**](https://github.com/brunocalado/sf2e-summons) | Puts summoned creatures on the map and removes them when the spell ends. |
+| 🎨 [**Toolkit**](https://github.com/brunocalado/sf2e-toolkit) | The look shared by these modules. It does nothing alone; the others require it. |
+| 👁️ [**Visioner**](https://github.com/brunocalado/sf2e-visioner) | Tracks who can see whom, and how much cover each target has. |
