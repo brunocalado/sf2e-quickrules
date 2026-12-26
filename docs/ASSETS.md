@@ -8,7 +8,7 @@ Every font, image, model or sound the module ships, where it comes from and unde
 |---|---|---|---|---|
 | `assets/robot/*.webp` | "360 Sphere Robot", https://sketchfab.com/3d-models/360-sphere-robot-a0bd28b7133648848427a5c27975611b | mikeramos | CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ | The floating button |
 
-Changes to the robot: the 3D model was animated and rendered in Blender as the ten images in the folder, with new eye colours.
+Changes to the robot: the 3D model was animated and rendered in Blender as the eleven images in the folder, with new eye colours.
 
 ## Made for this module
 

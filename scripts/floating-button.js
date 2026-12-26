@@ -38,12 +38,12 @@ export function drawFloatingButton() {
   button.ariaLabel = "Open Quick Rules";
   button.dataset.tooltip = "Quick Rules";
   if (style === "icon") button.innerHTML = '<i class="fa-solid fa-book-open" inert></i>';
-  else addRobot(button, style === "robot");
+  else addRobot(button);
   document.body.append(button);
   // The browser window may be smaller than when the button was last moved.
   place(button, game.settings.get(MODULE_ID, SETTINGS.floatingPosition));
-  // It appears already on its side, without being seen turning.
-  for (const turn of button.getAnimations({ subtree: true })) turn.finish();
+  // After it has a place, so that it appears already on its side instead of turning.
+  if (style === "robot") animateRobot();
   makeDraggable(button);
 }
 
@@ -52,7 +52,7 @@ export function reactWithRobot(clip) {
   robot?.react(clip);
 }
 
-function addRobot(button, isAnimated) {
+function addRobot(button) {
   const size = game.settings.get(MODULE_ID, SETTINGS.floatingSize);
   button.classList.add("is-robot");
   button.style.setProperty("--robot-size", `${size}px`);
@@ -62,8 +62,9 @@ function addRobot(button, isAnimated) {
   img.draggable = false;
   button.append(img);
   robot = new Robot(img);
-  if (!isAnimated) return;
-  button.classList.add("is-animated");
+}
+
+function animateRobot() {
   drawn = new AbortController();
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const animate = () => (reduced.matches ? robot.stop() : robot.start());
@@ -79,9 +80,9 @@ function place(button, { left, top }) {
   };
   button.style.left = `${position.left}px`;
   button.style.top = `${position.top}px`;
-  // The clips look to the left: on the left half they are mirrored, and the robot always looks at the scene.
+  // It looks at the scene from either side.
   const offCenter = position.left + button.offsetWidth / 2 - window.innerWidth / 2;
-  if (Math.abs(offCenter) > TURN_SLACK) button.classList.toggle("is-mirrored", offCenter < 0);
+  if (Math.abs(offCenter) > TURN_SLACK) robot?.face(offCenter < 0);
   return position;
 }
 

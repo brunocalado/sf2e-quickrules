@@ -40,11 +40,8 @@
       height: 100%;
       border: none;
       pointer-events: none;
-    }
-    &.is-mirrored img { scale: -1 1; }
-    /* On the image only: a transition on the button would make the drag trail again. */
-    @media (prefers-reduced-motion: no-preference) {
-      &.is-animated img { transition: scale 0.25s ease; }
+
+      &.is-mirrored { scale: -1 1; }
     }
   }
 

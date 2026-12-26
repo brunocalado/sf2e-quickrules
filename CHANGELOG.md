@@ -16,6 +16,6 @@
 - [Added] The statistics of the 74 starships of Tech Core, a page for each one in the GM's group, with a table for each size that lists level, AC, HP, SP and Speed, and the actions and features that many of them share.
 - [Added] Send to chat posts a rule for the table, with a button that opens it in each one's own window. The GM can also show a rule, which opens it at once on every player's screen.
 - [Added] A little robot floats over the scene and opens Quick Rules. Drag it anywhere, choose its size, or replace it with a plain icon, a still robot or nothing in the settings.
-- [Added] The robot turns to face the middle of the screen when you drag it to the other side.
+- [Added] The robot turns its head to face the middle of the screen when you drag it to the other side.
 - [Added] Table content, in the module's settings: the GM chooses journals of the world and compendiums of items or journals, and they are listed under This table and searched with the rules. Nothing is copied: an edit shows up at once, and each player finds only the pages and compendiums they may already see.
 - [Added] The robot cheers or gets scared at critical successes and critical failures, on the side of whoever it belongs to: when a creature critically hits your character, yours is scared and the GM's cheers. Secret rolls are never given away, and a setting turns it off.
