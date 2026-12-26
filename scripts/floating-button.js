@@ -15,6 +15,8 @@ const BUTTON_ID = `${MODULE_ID}-button`;
 // How far the pointer moves before a press becomes a drag, and the least space left to the window's edges.
 const DRAG_THRESHOLD = 4;
 const MARGIN = 10;
+// How far past the middle of the window the robot goes before it turns, so that it does not flicker when dragged along it.
+const TURN_SLACK = 40;
 
 /** The robot on the button, when the button has one, and what ends its timers and listeners. */
 let robot = null;
@@ -40,6 +42,8 @@ export function drawFloatingButton() {
   document.body.append(button);
   // The browser window may be smaller than when the button was last moved.
   place(button, game.settings.get(MODULE_ID, SETTINGS.floatingPosition));
+  // It appears already on its side, without being seen turning.
+  for (const turn of button.getAnimations({ subtree: true })) turn.finish();
   makeDraggable(button);
 }
 
@@ -59,6 +63,7 @@ function addRobot(button, isAnimated) {
   button.append(img);
   robot = new Robot(img);
   if (!isAnimated) return;
+  button.classList.add("is-animated");
   drawn = new AbortController();
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const animate = () => (reduced.matches ? robot.stop() : robot.start());
@@ -74,6 +79,9 @@ function place(button, { left, top }) {
   };
   button.style.left = `${position.left}px`;
   button.style.top = `${position.top}px`;
+  // The clips look to the left: on the left half they are mirrored, and the robot always looks at the scene.
+  const offCenter = position.left + button.offsetWidth / 2 - window.innerWidth / 2;
+  if (Math.abs(offCenter) > TURN_SLACK) button.classList.toggle("is-mirrored", offCenter < 0);
   return position;
 }
 

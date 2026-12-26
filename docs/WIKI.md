@@ -113,7 +113,7 @@ The GM can add journals and compendiums, and they are listed under **This table*
 
 ## The robot
 
-Click it to open the window. Drag it to where it does not get in the way, and it stays there in that browser.
+Click it to open the window. Drag it to where it does not get in the way, and it stays there in that browser. It turns to face the middle of the screen, whichever side it is on.
 
 Now and then it looks around, blinks or plays. It also reacts to critical rolls:
 
