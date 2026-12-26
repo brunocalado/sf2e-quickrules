@@ -3,6 +3,9 @@
   "title": "SF2e Quick Rules",
   "description": "One search for every Starfinder 2e rule, condition, action, trait, spell and item, in a window made for the table.",
   "version": "0.0.1",
+  "url": "https://github.com/brunocalado/sf2e-quickrules",
+  "manifest": "https://github.com/brunocalado/sf2e-quickrules/releases/latest/download/module.json",
+  "download": "https://github.com/brunocalado/sf2e-quickrules/releases/download/0.0.1/module.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
@@ -27,7 +30,8 @@
     "requires": [
       {
         "id": "sf2e-toolkit",
-        "type": "module"
+        "type": "module",
+        "manifest": "https://github.com/brunocalado/sf2e-toolkit/releases/latest/download/module.json"
       }
     ]
   },
