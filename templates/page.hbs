@@ -1,0 +1,46 @@
+<article class="rules-page">
+  {{#if entry}}
+  <header>
+    <div class="page-tools">
+      <button type="button" class="sf-btn is-quiet is-icon" data-action="back" aria-label="Back" data-tooltip="Back"
+              {{disabled (not canGoBack)}}><i class="fa-solid fa-arrow-left" inert></i></button>
+      <button type="button" class="sf-btn is-quiet is-icon" data-action="forward" aria-label="Forward" data-tooltip="Forward"
+              {{disabled (not canGoForward)}}><i class="fa-solid fa-arrow-right" inert></i></button>
+    </div>
+    <h1>{{title}}</h1>
+    <div class="page-tools">
+      <button type="button" class="sf-btn is-quiet is-icon favorite" data-action="toggleFavorite" aria-pressed="{{favorite}}"
+              {{#if favorite}}aria-label="Remove from favorites" data-tooltip="Remove from favorites"
+              {{else}}aria-label="Add to favorites" data-tooltip="Add to favorites"{{/if}}>
+        <i class="{{#if favorite}}fa-solid{{else}}fa-regular{{/if}} fa-star" inert></i></button>
+      <button type="button" class="sf-btn is-quiet is-icon" data-action="changeTextSize" data-step="-10"
+              aria-label="Smaller text" data-tooltip="Smaller text">A-</button>
+      <button type="button" class="sf-btn is-quiet is-icon" data-action="changeTextSize" data-step="10"
+              aria-label="Larger text" data-tooltip="Larger text">A+</button>
+      <button type="button" class="sf-btn is-quiet is-icon" data-action="sendToChat" aria-label="Send to chat"
+              data-tooltip="Send to chat"><i class="fa-solid fa-comment" inert></i></button>
+      {{#if isGM}}
+      <span data-tooltip-text="{{#if whyHidden}}{{whyHidden}}{{else}}Show to players{{/if}}">
+        <button type="button" class="sf-btn is-quiet is-icon" data-action="showToPlayers" aria-label="Show to players"
+                {{disabled whyHidden}}><i class="fa-solid fa-users" inert></i></button>
+      </span>
+      {{/if}}
+      {{#if openable}}
+      <button type="button" class="sf-btn is-small" data-action="openDocument">Open</button>
+      {{/if}}
+    </div>
+    <div class="page-meta">
+      <span>{{kind}}</span>
+      {{#each traits}}
+      {{#if id}}<button type="button" class="sf-tag" data-action="openEntry" data-entry-id="{{id}}">{{label}}</button>
+      {{else}}<span class="sf-tag">{{label}}</span>{{/if}}
+      {{/each}}
+    </div>
+  </header>
+  <div class="page-body">
+    {{#if html}}{{{html}}}{{else}}<p class="sf-empty">Its sheet has the rest: press Open.</p>{{/if}}
+  </div>
+  {{else}}
+  <div class="page-body"><p class="sf-empty">{{#if loading}}Reading the rules...{{else}}Pick a rule on the left.{{/if}}</p></div>
+  {{/if}}
+</article>

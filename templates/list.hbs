@@ -1,0 +1,45 @@
+<nav class="rules-list" aria-label="Rules">
+  {{#if loading}}
+  <p class="sf-empty"><i class="fa-solid fa-spinner fa-spin" inert></i> Reading the rules...</p>
+  {{/if}}
+  {{#each results}}
+  <button type="button" class="entry is-result {{#if selected}}is-selected{{/if}} {{#if cursor}}is-cursor{{/if}}"
+          data-action="openEntry" data-entry-id="{{id}}" data-result="{{@index}}" {{#if selected}}aria-current="true"{{/if}}>
+    <span>{{name}}</span><small>{{from}}</small>
+  </button>
+  {{/each}}
+  {{#if more}}<p class="note">And {{more}} more. Type another word to narrow it.</p>{{/if}}
+  {{#if query}}{{#unless results}}<p class="sf-empty">No rule has "{{query}}".</p>{{/unless}}{{/if}}
+  {{#*inline "row"}}
+  <button type="button" class="entry {{#if section}}is-section{{/if}} {{#if selected}}is-selected{{/if}}"
+          data-action="openEntry" data-entry-id="{{id}}" {{#if selected}}aria-current="true"{{/if}}>
+    <span>{{name}}</span>{{#if from}}<small>{{from}}</small>{{/if}}
+  </button>
+  {{/inline}}
+  {{#each groups}}
+  <section>
+    {{#if toggle}}
+    <button type="button" class="group-head" data-action="toggleGroup" data-group="{{key}}" aria-expanded="{{open}}">
+      <i class="fa-solid {{#if open}}fa-chevron-down{{else}}fa-chevron-right{{/if}}" inert></i>
+      <span>{{label}}</span><span class="count">{{count}}</span>
+    </button>
+    {{else if jump}}
+    <button type="button" class="group-head" data-action="filterGroup" data-group="{{key}}">
+      <i class="fa-solid fa-arrow-right" inert></i>
+      <span>{{label}}</span><span class="count">{{count}}</span>
+    </button>
+    {{else}}
+    <p class="group-head"><span>{{label}}</span><span class="count">{{count}}</span></p>
+    {{/if}}
+    {{#if empty}}<p class="sf-empty">Nothing here that you can see.</p>{{/if}}
+    {{#each rows}}{{> row}}{{/each}}
+    {{#each shelves}}
+    <button type="button" class="group-head is-shelf" data-action="toggleGroup" data-group="{{key}}" aria-expanded="{{open}}">
+      <i class="fa-solid {{#if open}}fa-chevron-down{{else}}fa-chevron-right{{/if}}" inert></i>
+      <span>{{label}}</span><span class="count">{{count}}</span>
+    </button>
+    {{#each rows}}{{> row}}{{/each}}
+    {{/each}}
+  </section>
+  {{/each}}
+</nav>

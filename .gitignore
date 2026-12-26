@@ -1,0 +1,18 @@
+# Development files that stay on this machine
+plans/
+mockups/
+artifacts/
+.claude/
+CLAUDE.md
+.claudeignore
+.vscode/
+checks/
+docs/rules-pages.md
+tools/*
+!tools/build-packs.mjs
+
+node_modules/
+
+# Compendium packs are built from packs/_source by `npm run pack`
+packs/*
+!packs/_source/

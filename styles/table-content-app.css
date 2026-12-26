@@ -1,0 +1,56 @@
+/*!
+ * SF2e Quick Rules
+ * 2026 https://github.com/brunocalado
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License version 3.
+ */
+
+/* The frame, the rows, the toggles and the footer come from SF2e Toolkit. This lays them out. */
+.sf2e-quickrules.table-content-window {
+  min-width: 380px;
+  min-height: 320px;
+
+  & .window-content {
+    padding: 0;
+    overflow: hidden;
+  }
+
+  & .table-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    min-height: 0;
+    padding: var(--space-4);
+  }
+
+  & .sf-hint { margin: 0; }
+
+  & .lists {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    min-height: 0;
+    overflow-y: auto;
+  }
+
+  & h3 {
+    margin: 0 0 var(--space-2);
+    border: 0;
+  }
+
+  & .sf-row {
+    --sf-cols: auto minmax(0, 1fr) auto;
+    font-size: 14px;
+
+    &.is-missing { --sf-cols: minmax(0, 1fr) auto; }
+    & span { overflow-wrap: anywhere; }
+
+    & small {
+      color: var(--text-2);
+      font-size: 12px;
+    }
+  }
+}

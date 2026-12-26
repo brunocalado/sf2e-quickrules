@@ -1,0 +1,26 @@
+{
+  "_id": "YOLcIh1O3BdEPGzh",
+  "name": "Licence",
+  "pages": [
+    {
+      "_id": "AuDuTtjh4HhQ96rc",
+      "name": "Licence",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<p>The rules pages of this module, which are the files in <code>packs/_source/rules</code> and the compendium &quot;SF2e Quick Rules&quot;, are under the ORC License. You may copy, change and share them under the same licence.</p>\n<p>The code of SF2e Quick Rules is under the GNU General Public License version 3. See the file <code>LICENSE</code>.</p>\n<h2>ORC Notice</h2>\n<p>This product is licensed under the ORC License located at the Library of Congress at TX 9-307-067 and available online at various locations including <a href=\"https://paizo.com/orclicense\">https://paizo.com/orclicense</a>, <a href=\"https://azoralaw.com/orclicense\">https://azoralaw.com/orclicense</a>, and others. All warranties are disclaimed as set forth therein.</p>\n<h2>Attribution</h2>\n<p>This product is based on the following game products. The rules that the window reads from the installed Starfinder Second Edition system come from them too.</p>\n<ul>\n<li>Starfinder Player Core © 2025 Paizo Inc., Authors: Jessica Catalan, Thurston Hillman, Jenny Jarzabski, Mike Kimmel, and Dustin Knight</li>\n<li>Starfinder GM Core © 2025 Paizo Inc., Authors: Jessica Catalan, Thurston Hillman, Jenny Jarzabski, Mike Kimmel, and Dustin Knight.</li>\n<li>Starfinder Alien Core © 2025 Paizo Inc. Authors: Kate Baker, Lau Bannenberg, Rigby Bendele, Vishesh Bhartiya, Joseph Blomquist, Jeremy Blum, Tineke Bolleman, Brent Bowser, Michael Bramnik, Patrick Brennan, Charlie Brooks, Jessica Catalan, Brite Cheney, Jeremy Corff, Caryn DiMarco, Anthony Dollinger, Steve Fidler, Kim Frandsen, Andrew D. Geels, Basheer Ghouse, Sen H.H.S., Katrina Hennessy, Thurston Hillman, Joan Hong, Jenny Jarzabski, Sara Jeffers, Mikko Kallio, Lysle Kapp, Mike Kimmel, Dustin Knight, Cole Kronewitter, Mahpiya, Letterio Mammoliti, Randal Meyer, Jacob W. Michaels, Matt Morris, Dennis Muldoon, Quinn Murphy, Elizabeth V Nold, Chesley Oxendine, Emily Parks, Glen Parnell, Randy Price, Kyle T. Raes, Jessica Redekop, Erin Roberts, James Rodehaver, David N. Ross, Pidj Sorensen, Joel Southall, Kendra Leigh Speedling, Drew Taylor, Sam W Tennyson, Jalen Todd, Ruvaid Virk, Viditya Voleti, Christopher Wasko, Nicholas Wasko, Jackson Wery, Shan Wolf, and Basil Wright.</li>\n<li>Starfinder Tech Core © 2026 Paizo Inc. Authors: James Abendroth, Alexander Augunas, Kate Baker, James Beck, Vishesh Bhartiya, Harry Bigle, Joseph Blomquist, Tineke Bolleman, Jessica Catalan, Brite Cheney, John Curtin, Alison Cybe, Kim Frandsen, Sasha Laranoa Harving, Dustin Knight, Derry Luttrell, Mahpiya, Randal Meyer, Solomon St. John, Tony Saunders, Abbey Schnell, Sam W Tennyson, Aras Yazgan</li>\n<li>Starfinder Galactic Ancestries © 2026 Paizo Inc. Authors: Kate Baker, Rigby Bendele, Brent Bowser, Michael Bramnik, Jessica Catalan, John Compton, John Curtin, Anthony Dollinger, Ivis K. Flanagan, John Godek III, Thurston Hillman, Jenny Jarzabski, Mike Kimmel, Dustin Knight, Derry Luttrell, Jessica Redekop, Tony Saunders, Abbey Schnell, Sam W Tennyson, and Linda Zayas-Palmer</li>\n<li>Starfinder Absalom Station © 2026 Paizo Inc. Authors: James Beck, Rigby Bendele, Conner Berkheiser, Joseph Blomquist, Anthony Dollinger, Brooke Erickson, Sen H.H.S., Sasha Laranoa Harving, Jenny Jarzabski, Jason Keeley, Derry Luttrell, Marceline Miller, Quinn Murphy, Dave Nelson, Erin Roberts, Kendra Leigh Speedling, Christopher Wasko, Alex White, Shan Wolf, Isis Wozniakowska, and Aras Yazgan</li>\n<li>Starfinder Galaxy Guide © 2025 Paizo Inc., Authors: Kate Baker, Rigby Bendele, Joseph Blomquist, Jessica Catalan, John Compton, Anthony Dollinger, Alexi Greer, Sen H.H.S., Thurston Hillman, Jenny Jarzabski, Mike Kimmel, Dustin Knight, Dennis Muldoon, Quinn Murphy, Emily Parks, Letterio Mammoliti, and Kendra Leigh Speedling</li>\n</ul>\n<p>If you use our Licensed Material in your own published work, please credit the products above and this one, as follows:</p>\n<ul>\n<li>SF2e Quick Rules © 2026 Mestre Digital, <a href=\"https://github.com/brunocalado\">https://github.com/brunocalado</a></li>\n</ul>\n<h2>Reserved Material</h2>\n<p>Reserved Material elements in this product include all elements designated as Reserved Material under the ORC License. To avoid confusion, such items include the name SF2e Quick Rules and the module&#39;s artwork. The Reserved Material of Paizo Inc. stays with Paizo Inc. and was left out of the pages.</p>\n<h2>Expressly Designated Licensed Material</h2>\n<p>This product contains no Expressly Designated Licensed Material.</p>\n<h2>Paizo</h2>\n<p>Paizo Inc. does not publish, endorse or sponsor this module. Starfinder and the other trademarks owned by Paizo are property of Paizo Inc.</p>"
+      },
+      "sort": 100000,
+      "_key": "!journal.pages!YOLcIh1O3BdEPGzh.AuDuTtjh4HhQ96rc"
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_key": "!journal!YOLcIh1O3BdEPGzh"
+}

@@ -1,0 +1,35 @@
+<div class="table-content">
+  <p class="sf-hint">What you turn on is listed and searched with the rules, and comes before them. Nothing is copied, and each player finds only the pages and compendiums they may already see.</p>
+  <div class="lists">
+    {{#if missing}}
+    <section>
+      <h3 class="sf-label">Not found</h3>
+      <p class="sf-hint">Deleted, or part of a module that is turned off. They are kept until you remove them.</p>
+      {{#each missing}}
+      <div class="sf-row is-missing">
+        <input type="hidden" name="source" value="{{this}}">
+        <span>{{this}}</span>
+        <button type="button" class="sf-btn is-quiet is-small" data-action="removeSource">Remove</button>
+      </div>
+      {{/each}}
+    </section>
+    {{/if}}
+    {{#each lists}}
+    <section>
+      <h3 class="sf-label">{{label}}</h3>
+      {{#each rows}}
+      <label class="sf-row">
+        <input type="checkbox" class="sf-check" name="source" value="{{id}}" {{checked chosen}}>
+        <span>{{name}}</span><small>{{from}}</small>
+      </label>
+      {{else}}
+      <p class="sf-empty">{{empty}}</p>
+      {{/each}}
+    </section>
+    {{/each}}
+  </div>
+  <footer class="sf-foot">
+    <button type="button" class="sf-btn" data-action="close">Cancel</button>
+    <button type="submit" class="sf-btn is-primary">Save</button>
+  </footer>
+</div>

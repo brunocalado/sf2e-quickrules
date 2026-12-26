@@ -1,0 +1,55 @@
+{
+  "id": "sf2e-quickrules",
+  "title": "SF2e Quick Rules",
+  "description": "One search for every Starfinder 2e rule, condition, action, trait, spell and item, in a window made for the table.",
+  "version": "0.0.1",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "authors": [
+    {
+      "name": "Mestre Digital",
+      "url": "http://youtube.com/@mestredigital"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "sf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "1.7.2",
+          "verified": "1.7.2"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "sf2e-toolkit",
+        "type": "module"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "packs": [
+    {
+      "name": "rules",
+      "label": "SF2e Quick Rules",
+      "type": "JournalEntry",
+      "path": "packs/rules",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "styles": [
+    "styles/quick-rules-app.css",
+    "styles/chat-card.css",
+    "styles/floating-button.css",
+    "styles/table-content-app.css"
+  ]
+}

@@ -1,0 +1,12 @@
+<search class="rules-search">
+  <label class="sf-search">
+    <i class="fa-solid fa-magnifying-glass" inert></i>
+    <input class="sf-input" type="search" value="{{query}}" placeholder="Search the rules" aria-label="Search the rules"
+           autocomplete="off" spellcheck="false" autofocus>
+  </label>
+  <nav class="sf-tabs" role="tablist" aria-label="Kind of rule">
+    {{#each groups}}
+    <button type="button" role="tab" data-action="filterGroup" data-group="{{key}}" aria-selected="{{selected}}"{{#if hidden}} hidden{{/if}}>{{label}}</button>
+    {{/each}}
+  </nav>
+</search>

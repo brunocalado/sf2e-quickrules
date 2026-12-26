@@ -1,0 +1,321 @@
+/*!
+ * SF2e Quick Rules
+ * 2026 https://github.com/brunocalado
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License version 3.
+ */
+
+/* The tokens, the fonts and the shared components (the frame, buttons, tags) come from SF2e Toolkit. What is
+   here lays the window out and styles the two things only it has: the list of rules and the page being read. */
+.sf2e-quickrules.rules-window {
+  min-width: 640px;
+  min-height: 360px;
+
+  & .window-content {
+    display: grid;
+    grid-template: auto minmax(0, 1fr) / 280px minmax(0, 1fr);
+    gap: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  /* ---- Search ---- */
+
+  & .rules-search {
+    grid-column: 1 / -1;
+    background: var(--bg-panel);
+
+    & .sf-search { margin: var(--space-2) var(--space-3) 0; }
+    & .sf-tabs { padding: 0 var(--space-1); }
+    & .sf-tabs > button { height: 34px; padding: 0 10px; }
+  }
+
+  /* ---- List ---- */
+
+  & .rules-list {
+    padding: var(--space-2) 0;
+    background: var(--bg-panel);
+    border-right: 1px solid var(--border-divider);
+    overflow-y: auto;
+  }
+
+  & .rules-list .sf-empty {
+    margin: var(--space-2);
+  }
+
+  & .group-head,
+  & .entry {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--space-2);
+    width: 100%;
+    height: auto;
+    min-height: 32px;
+    margin: 0;
+    padding: 5px var(--space-3);
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    outline: none;
+    color: var(--text-1);
+    font-family: var(--font-text);
+    font-size: 14px;
+    line-height: 1.35;
+    text-align: left;
+    text-shadow: none;
+    white-space: normal;
+  }
+
+  & .group-head {
+    font-family: var(--font-heading);
+    font-weight: 600;
+
+    & i {
+      width: 12px;
+      color: var(--text-2);
+      font-size: 11px;
+    }
+
+    & .count {
+      margin-left: auto;
+      color: var(--text-2);
+      font-family: var(--font-data);
+      font-size: 12px;
+      font-weight: 400;
+    }
+  }
+
+  & .entry {
+    padding-left: calc(var(--space-3) + 12px + var(--space-2));
+
+    & small {
+      margin-left: auto;
+      color: var(--text-2);
+      font-size: 12px;
+    }
+  }
+
+  /* A part of a group's list, one step in from the group's head, with its rows one step further. */
+  & .group-head.is-shelf {
+    padding-left: calc(var(--space-3) + 12px + var(--space-2));
+    font-family: var(--font-text);
+    font-weight: 400;
+  }
+
+  & .group-head.is-shelf ~ .entry {
+    padding-left: calc(var(--space-3) + 2 * (12px + var(--space-2)));
+  }
+
+  & .entry.is-result {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding-left: var(--space-3);
+
+    & small { margin-left: 0; }
+  }
+
+  /* What Enter opens. It is the keyboard's place, so it has the colour of the focus ring. */
+  & .entry.is-cursor {
+    outline: 1px solid var(--focus);
+    outline-offset: -1px;
+  }
+
+  & .rules-list .note {
+    margin: var(--space-2) var(--space-3);
+    color: var(--text-2);
+    font-size: 13px;
+  }
+
+  & .entry.is-section {
+    min-height: 28px;
+    padding-left: calc(var(--space-3) + 12px + var(--space-5));
+    color: var(--text-2);
+    font-size: 13px;
+  }
+
+  & .entry.is-selected {
+    background: linear-gradient(var(--accent-soft), var(--accent-soft)), var(--bg-card);
+    box-shadow: inset 3px 0 0 var(--accent);
+    color: var(--text-1);
+  }
+
+  & button.group-head:hover,
+  & .entry:not(.is-selected):hover {
+    background: var(--bg-card);
+  }
+
+  & button.group-head:focus-visible,
+  & .entry:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: -2px;
+  }
+
+  /* ---- Page ---- */
+
+  & .rules-page {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--bg-app);
+  }
+
+  & .rules-page > header {
+    flex: none;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3) var(--space-3);
+    background: var(--bg-panel);
+    border-bottom: 1px solid var(--border-divider);
+
+    & h1 {
+      margin: 0;
+      border: 0;
+      color: var(--text-1);
+      font-family: var(--font-heading);
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+  }
+
+  & .page-tools {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+  }
+
+  & .favorite[aria-pressed="true"] i {
+    color: var(--accent);
+  }
+
+  & .page-meta {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    padding-left: var(--space-2);
+    color: var(--text-2);
+    font-size: 13px;
+
+    & > span:first-child {
+      margin-right: var(--space-1);
+    }
+
+    & button.sf-tag {
+      width: auto;
+      min-height: 0;
+      margin: 0;
+
+      &:hover { border-color: var(--text-4); }
+      &:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+    }
+  }
+
+  & .page-body {
+    flex: 1;
+    min-height: 0;
+    padding: var(--space-4) var(--space-5) var(--space-6);
+    overflow-y: auto;
+    color: var(--text-1);
+    font-size: calc(15px * var(--page-size, 1));
+    line-height: 1.6;
+  }
+}
+
+/* ---- The text of a page ---- */
+
+.sf2e-quickrules .page-body {
+  /* 75 characters or so to a line, whatever the width of the window. Tables may use all of it. */
+  & > :not(table, .sf-empty) {
+    max-width: 46em;
+  }
+
+  & :is(h1, h2, h3, h4) {
+    margin: 1.3em 0 0.4em;
+    padding: 0;
+    border: 0;
+    color: var(--text-1);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  & > :first-child { margin-top: 0; }
+  & h1 { font-size: 1.45em; }
+  & h2 { font-size: 1.3em; }
+  & h3 { font-size: 1.15em; }
+  & h4 { font-size: 1em; }
+
+  & .is-target {
+    padding-left: 10px;
+    box-shadow: inset 3px 0 0 var(--accent);
+  }
+
+  & mark {
+    padding: 0 2px;
+    background: var(--fill-planned);
+    border-radius: 2px;
+    box-shadow: inset 0 -2px 0 var(--text-1);
+    color: var(--text-1);
+  }
+
+  & :is(p, ul, ol) { margin: 0 0 0.8em; }
+  & li { margin: 0.25em 0; }
+  & strong { color: var(--text-1); }
+
+  & :is(a.content-link, a.inline-roll, a.inline-check, span[data-pf2-action]) {
+    padding: 1px 5px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    color: var(--text-1);
+
+    & i { color: var(--text-2); }
+    &:hover { border-color: var(--text-4); }
+    &:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+  }
+
+  & hr {
+    height: 1px;
+    margin: 1em 0;
+    background: var(--border-strong);
+    border: 0;
+  }
+
+  & table {
+    width: auto;
+    min-width: min(100%, 26em);
+    margin: 0 0 1em;
+    background: var(--bg-callout);
+    border: 1px solid var(--border);
+    border-collapse: collapse;
+    color: var(--text-1);
+    font-size: 0.93em;
+  }
+
+  /* The system stripes its tables in parchment. */
+  & tr { background: none; }
+
+  & :is(th, td) {
+    padding: 0.4em 0.75em;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid var(--border-divider);
+    text-align: left;
+  }
+
+  & th,
+  & thead td {
+    background: var(--bg-raised);
+    color: var(--text-1);
+    font-weight: 600;
+    text-shadow: none;
+  }
+}
