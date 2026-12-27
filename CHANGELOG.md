@@ -1,4 +1,4 @@
-# Unreleased
+# 0.0.1
 
 - [Added] Every tab lists what it holds. Spells, feats, equipment and creatures are listed by level, and character options by kind. In All, the name of a large group opens its tab.
 - [Added] Every rule, condition, action, trait, spell, feat, item and creature of the installed sf2e system is read as an entry that a search can find.
